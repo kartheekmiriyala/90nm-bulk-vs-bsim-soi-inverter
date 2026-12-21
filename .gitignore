@@ -1,0 +1,12 @@
+# SPICE / simulator binaries & archives
+Spice64/
+*.7z
+*.zip
+*.exe
+*.raw
+
+# Python / OS caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
