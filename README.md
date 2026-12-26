@@ -55,4 +55,4 @@ All geometries and bias conditions are locked across all three architectures: `L
 
 ## Companion Portfolio Repositories
 - **Device & Process TCAD:** [`mosfet-modeling-in-tcad`](https://github.com/kartheekmiriyala/mosfet-modeling-in-tcad) — 2-D/3-D Sentaurus TCAD (`SDE`, `SWB`, `DIBL`, `AC C-V`, `SProcess`) + FDSOI cryogenic references.
-- **Flagship 3-D GAA Architecture:** `stacked-gaa-nanosheet-jlfet-tcad` — Vertically stacked GAA poly-Si nanosheet p-JLFET model & IEEE JEDS benchmark.
+- **Flagship 3-D GAA Architecture:** [`stacked-gaa-nanosheet-jlfet-tcad`](https://github.com/kartheekmiriyala/stacked-gaa-nanosheet-jlfet-tcad) ([Interactive 3-D Explorer](https://kartheekmiriyala.github.io/stacked-gaa-nanosheet-jlfet-tcad/)) — Vertically stacked GAA poly-Si nanosheet p-JLFET model & *IEEE JEDS* benchmark.
